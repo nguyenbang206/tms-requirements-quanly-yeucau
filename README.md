@@ -19,8 +19,6 @@ TMS - Hệ thống Quản lý Đào tạo (ICTU)
 | In Analysis | BA đang phân tích |
 | Specified | Đã có acceptance criteria |
 | In Development | Developer đang code |
-14
-Chương 5. Công cụ hỗ trợ quản lý yêu cầu
 | In Review | QA đang test |
 | Done | Đã hoàn thành, đã merge |
 ### Traceability
